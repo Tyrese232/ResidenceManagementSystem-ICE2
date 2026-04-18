@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ResidenceManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ResidenceManagementSystem.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ResidenceManagementSystem.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ResidenceManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\bin\Debug\net10.0\ResidenceManagementSystem.exe
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\bin\Debug\net10.0\ResidenceManagementSystem.deps.json
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\bin\Debug\net10.0\ResidenceManagementSystem.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\bin\Debug\net10.0\ResidenceManagementSystem.dll
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\bin\Debug\net10.0\ResidenceManagementSystem.pdb
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ResidenceManagementSystem.dll
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\refint\ResidenceManagementSystem.dll
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ResidenceManagementSystem.pdb
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ResidenceManagementSystem.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\ResidenceManagementSystem\ResidenceManagementSystem\obj\Debug\net10.0\ref\ResidenceManagementSystem.dll
